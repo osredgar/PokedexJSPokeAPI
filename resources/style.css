@@ -1,0 +1,70 @@
+body {
+    background: #12151a;;
+    color: #e2e2e2;
+    margin: 0;
+    font-family: 'Segoe UI';
+}
+
+.container {
+    padding: 40px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 54px;
+}
+
+h2 {
+    margin-bottom: -0.4em;
+}
+
+.pokedex {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-gap: 20px;
+    padding-inline-start: 0;
+}
+
+.card {
+    list-style: none;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10%;
+    position: relative;
+    background-color: #1a1d20;
+    border: .3rem solid var(--type-color);
+    height: 300px;
+    width: auto;
+}
+
+.card::after {
+    content: "";
+    display: block;
+}
+
+.card-title {
+    text-transform: capitalize;
+    padding: 0px;
+    margin-bottom: 0px;
+    font-size: 32px;
+    font-weight: 600;
+    position: relative;
+    z-index: 2;
+}
+
+.card-subtitle {
+    margin-top: 5px;
+    color: #666;
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+    z-index: 2;
+}
+
+.card-image
+{
+    height: 70%;
+    position: relative;
+    z-index: 2;
+}
